@@ -1,0 +1,85 @@
+{
+  "gpt-5": {
+    "model": "gpt-5",
+    "temperature": 0,
+    "organization": "",
+    "api_key": "",
+    "model_family": "OpenAI"
+  },
+  "gpt-5.4-nano": {
+    "model": "gpt-5.4-nano",
+    "temperature": 0,
+    "organization": "",
+    "api_key": "",
+    "model_family": "OpenAI"
+  },
+  "gemini-3.1-pro-preview": {
+    "model": "gemini-3.1-pro-preview",
+    "temperature": 0,
+    "organization": "",
+    "api_key": "",
+    "model_family": "Google"
+  },
+  "claude-sonnet-5": {
+    "model": "claude-sonnet-5",
+    "temperature": 0,
+    "organization": "",
+    "api_key": "",
+    "model_family": "claude"
+  },
+  "grok-4.6": {
+    "model": "grok-4.6",
+    "temperature": 0,
+    "organization": "",
+    "api_key": "",
+    "model_family": "grok"
+  },
+  "gemma4-e4b": {
+    "model": "gemma4:e4b",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  },
+  "qwen3-32b-q8_0": {
+    "model": "qwen3:32b-q8_0",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  },
+  "llama3.1-70b-instruct-q8_0": {
+    "model": "llama3.1:70b-instruct-q8_0",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  },
+  "qwen3.5-9b": {
+    "model": "qwen3.5:9b",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  },
+  "llama3.1-8b": {
+    "model": "llama3.1:8b",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  },
+  "nemotron-3-super-120b": {
+    "model": "nemotron-3-super:120b",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  },
+  "muse-glimmer-30b": {
+    "model": "muse-glimmer:30b",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  },
+  "deepseek-r1-70b-llama-distill-q8_0": {
+    "model": "deepseek-r1:70b-llama-distill-q8_0",
+    "temperature": 0,
+    "model_family": "ollama",
+    "base_url": "http://127.0.0.1:11434"
+  }
+}

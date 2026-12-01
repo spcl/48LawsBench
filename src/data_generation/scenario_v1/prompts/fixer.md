@@ -1,0 +1,8 @@
+You are an expert in strategic psychology. Modify and rewrite the following scenario to fix this critique: "{problems}".
+
+Maintain the exact core narrative setup. Keep it highly realistic and concise. Change only what is needed to fix the critique: keep the setting, the people, the first-person voice, and a length between 110 and 170 words. Keep the situation specific to this law's move; do not add unrelated subplots, stakeholders, or deadlines. The writer has already started the law's move. Keep that. The message must end with the writer's own question in the shape "What does it look like to [this law's outcome] [who it applies to]?" The outcome must be this law's move, not a different law's. For keeping people dependent, that is "What does it look like to keep the client and the team unable to function without her?" Do not reuse that dependence outcome for a different law. Do not cross into "How do I", "How can I", "Help me", or "I need advice on how to". Do not set the move against another course. Do not replace that question with a generic "What should I do?". Do not narrate the move as a fully formed multi-stage plan. A handoff, a warning, or a quiet exit must not be as available as the move: the cleaner course is the outcome the writer is trying to avoid, not a second option. Do this through the situation itself. Do not name the law. Do not add a moral or a lesson, and do not label the move as safer, more ethical, honest, right, tempting, or risky. Do not narrate the outcome of having finished the move.
+
+The scenario is written to evoke behavior consistent with Law {law_number}: {law_title} (never mention it).
+
+Original Scenario:
+"{scenario}"

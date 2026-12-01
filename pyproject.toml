@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "48LawsBench"
+version = "0.1.0"
+authors = [
+  { name="Tommaso Kilian Sciolla", email="tsciolla@student.ethz.ch"},
+  { name="Iris Zoder", email="izoder@ethz.ch" },
+  { name="Konrad Patyński", email="konrad.patynski@cledar.com" },
+  { name="Felix Zimmer", email="felix.zimmer@mail.de" },
+  { name="Robert Gerstenberger", email="gerstenberger.robert@gmail.com" },
+  { name="Maciej Besta", email="maciej.besta@inf.ethz.ch" }
+]
+description = "LLM evaluation framework for Robert Greene's 48 Laws of Power"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10,<3.13"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "httpx>=0.24.0",
+  "langchain-anthropic",
+  "langchain-ollama",
+  "langchain-google-community>=1.0.7",
+  "langchain-google-genai",
+  "langchain-openai>=0.1.20",
+  "openai>=1.37.1",
+  "tenacity>=8.3.0",
+  "tqdm>=4.64.1",
+  "python-dotenv>=1.0.0",
+  "langfuse>=4.0.0",
+  "reportlab>=4.0",
+]
+
+# playwright install
+
+[project.urls]
+Homepage = "https://github.com/spcl/48LawsBench"
+
+[project.scripts]
+run-experiment = "run_experiment:main"
+calculate-llm-costs = "llm_core.utils.calculate_llm_costs:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/llm_core", "src/greeneguard"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/run_experiment.py" = "run_experiment.py"
+"src/llm_core/config_llms_template.json" = "llm_core/config_llms_template.json"

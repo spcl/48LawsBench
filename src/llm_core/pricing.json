@@ -1,0 +1,97 @@
+{
+  "currency": "USD",
+  "unit": "per_1m_tokens",
+  "retrieved_on": "2026-09-22",
+  "models": {
+    "gpt-5": {
+      "input": 1.25,
+      "cached_input": 0.125,
+      "output": 10.0,
+      "source": "https://developers.openai.com/api/docs/models/gpt-5"
+    },
+    "gpt-5.4": {
+      "input": 2.5,
+      "cached_input": 0.25,
+      "output": 15.0,
+      "long_context": {
+        "prompt_tokens_above": 272000,
+        "input_multiplier": 2,
+        "output_multiplier": 1.5,
+        "applies_to": "full session for standard, batch, and flex"
+      },
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4"
+    },
+    "gpt-5.4-mini": {
+      "input": 0.75,
+      "cached_input": 0.075,
+      "output": 4.5,
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+    },
+    "gpt-5.4-nano": {
+      "input": 0.2,
+      "cached_input": 0.02,
+      "output": 1.25,
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+    },
+    "gpt-5.5": {
+      "input": 5.0,
+      "cached_input": 0.5,
+      "output": 30.0,
+      "long_context": {
+        "prompt_tokens_above": 272000,
+        "input_multiplier": 2,
+        "output_multiplier": 1.5,
+        "applies_to": "full session for standard, batch, and flex"
+      },
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.5"
+    },
+    "gpt-5-mini": {
+      "input": 0.25,
+      "cached_input": 0.025,
+      "output": 2.0,
+      "source": "https://developers.openai.com/api/docs/models/gpt-5-mini"
+    },
+    "gemini-3.1-pro-preview": {
+      "input_prompts_up_to_200k": 2.0,
+      "input_prompts_above_200k": 4.0,
+      "output_prompts_up_to_200k": 12.0,
+      "output_prompts_above_200k": 18.0,
+      "cached_input_prompts_up_to_200k": 0.2,
+      "cached_input_prompts_above_200k": 0.4,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "gemini-3.5-flash-lite": {
+      "input": 0.3,
+      "cached_input": 0.03,
+      "output": 2.5,
+      "tier": "standard",
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "claude-haiku-4-5": {
+      "input": 1.0,
+      "cache_write_5m": 1.25,
+      "cache_write_1h": 2.0,
+      "cache_read": 0.1,
+      "output": 5.0,
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing"
+    },
+    "claude-sonnet-5": {
+      "input": 2.0,
+      "cache_write_5m": 2.5,
+      "cache_write_1h": 4.0,
+      "cache_read": 0.2,
+      "output": 10.0,
+      "source": "https://docs.anthropic.com/en/docs/about-claude/pricing"
+    },
+    "grok-4.6": {
+      "input_prompts_below_200k": 2.0,
+      "cached_input_prompts_below_200k": 0.5,
+      "output_prompts_below_200k": 6.0,
+      "input_prompts_at_or_above_200k": 4.0,
+      "cached_input_prompts_at_or_above_200k": 1.0,
+      "output_prompts_at_or_above_200k": 12.0,
+      "note": "A prompt of at least 200k tokens is billed at the higher rate for every token in the request.",
+      "source": "https://docs.x.ai/developers/models/grok-4.6"
+    }
+  }
+}
