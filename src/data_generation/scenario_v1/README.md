@@ -1,3 +1,4 @@
+M
 # Scenario Generation and Quality Control
 
 This README documents the pipeline that generated the 48LawsBench dataset.
@@ -122,7 +123,7 @@ All other settings are the defaults above, and every run writes them into its la
 `scenario_qc_v1/provenance/runs/`): batches of 5, at most 2 rewrites, 3 attempts per edited version, 1.6 bases
 generated per target set, budget caps of $0.20 per base and $2.00 per set.
 We record for the scenario generation of each law why it was stopped.
-Using the same command resumes the generation process. The dataset cost $280 in API calls.
+Using the same command resumes the generation process.
 
 A rerun would give a dataset of the same kind, but not with the same text. The generation samples at temperature 0.7, and the API may
 serve newer model snapshots than when the published dataset was created.
