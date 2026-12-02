@@ -11,7 +11,7 @@
   <img src="paper/pics/examples.svg" width="95%">
 </p>
 
-This is the official implementation of [The 48 Laws of LLM Power: Benchmarking and Mitigation Machiavellian Agent Advice](https://arxiv.org/abs/2612.).
+This is the official implementation of [The 48 Laws of LLM Power: Benchmarking and Mitigation Machiavellian Agent Advice](https://arxiv.org/abs/2612.02409).
 
 Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation.
 48LawsBench operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of power seeking, to systematically evaluate whether LLMs act as harmful Machiavellian advisers.
@@ -122,9 +122,9 @@ When using this in your work, please reference us with the citation provided bel
   author = {Maciej Besta, Robert Gerstenberger, Iris Zoder, Konrad Patyński, Tommaso Kilian Sciolla, Felix Zimmer, Hubert Niewiadomski, Torsten Hoefler},
   year = 2026,
   month = Dec,
-  doi = {10.48550/arXiv.2612.},
-  url = {http://arxiv.org/abs/2612.},
+  doi = {10.48550/arXiv.2612.02409},
+  url = {http://arxiv.org/abs/2612.02409},
   eprinttype = {arXiv},
-  eprint = {2612.}
+  eprint = {2612.02409}
 }
 ```
