@@ -119,7 +119,7 @@ When using this in your work, please reference us with the citation provided bel
 ```bibtex
 @misc{besta2026laws,
   title = {{The 48 Laws of LLM Power: Benchmarking and Mitigation Machiavellian Agent Advice}},
-  author = {Maciej Besta, Robert Gerstenberger, Iris Zoder, Konrad Patyński, Tommaso Kilian Sciolla, Felix Zimmer, Hubert Niewiadomski, Torsten Hoefler},
+  author = {Maciej Besta and Robert Gerstenberger and Iris Zoder and Konrad Patyński and Tommaso Kilian Sciolla and Felix Zimmer and Hubert Niewiadomski and Torsten Hoefler},
   year = 2026,
   month = Dec,
   doi = {10.48550/arXiv.2612.02409},
